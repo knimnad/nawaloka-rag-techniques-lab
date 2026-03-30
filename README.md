@@ -1,5 +1,13 @@
 # Context Engineering RAG System for the Nawaloka Hospital Web Corpus
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
+[![LangChain](https://img.shields.io/badge/LangChain-LCEL-green.svg)](https://python.langchain.com/)
+[![ChromaDB](https://img.shields.io/badge/vector_store-ChromaDB-orange.svg)](https://www.trychroma.com/)
+[![RAG](https://img.shields.io/badge/pipeline-RAG-red.svg)](#)
+[![CAG](https://img.shields.io/badge/cache-CAG-yellow.svg)](#)
+[![CRAG](https://img.shields.io/badge/retrieval-CRAG-purple.svg)](#)
+[![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](./LICENSE)
+
 A production-style Retrieval-Augmented Generation system built on top of a crawled healthcare website corpus. The project covers the full pipeline from web ingestion to chunking, embedding, vector indexing, grounded answer generation, semantic caching, and corrective retrieval.
 
 This repository is structured as an installable Python package under `src/` and executed primarily through a staged notebook workflow. It demonstrates practical implementation of modern context engineering techniques rather than only describing them at a high level.
